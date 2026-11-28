@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+Keys/
+
+# Windows shortcuts
+*.lnk
+.Shortcut.Ink
+
+# IDE / editor state
+.idea/
+.vscode/
+
+# LOG Files
+.out
+.log

@@ -1,0 +1,22 @@
+[33m"================================================================================"[33m
+[35mStarting[35m [35mWingetAutoUpdater[35m [35m[PID 15624]
+28-11-2026 13:55:17.53  INFO 15624 - [ main] : [0m[33mStarting WingetAutoUpdater v1.4.0 using Java/CMD runtime on MANISH-PC (MANISH)[33m
+28-11-2026 13:55:17.56  INFO 15624 - [ main] : [0m[33mLog file target: H:\My Drive\Configs And Keys\Bat Files\winget-update.log[33m
+28-11-2026 13:55:17.61  INFO 15624 - [ main] : [0m[33m[1/5] Checking winget CLI availability in PATH...[33m
+28-11-2026 13:55:17.70  INFO 15624 - [ main] : [0m[33mwinget CLI verified and ready.[33m
+28-11-2026 13:55:17.75  INFO 15624 - [ main] : [0m[33m[2/5] Refreshing winget package sources...[33m
+28-11-2026 13:55:40.00  INFO 15624 - [ main] : [0m[33m[winget] Updating all sources...[33m
+28-11-2026 13:55:40.06  INFO 15624 - [ main] : [0m[33m[winget] Updating source: msstore...[33m
+28-11-2026 13:55:40.13  INFO 15624 - [ main] : [0m[33m[winget] Done[33m
+28-11-2026 13:55:40.20  INFO 15624 - [ main] : [0m[33m[winget] Updating source: winget...[33m
+28-11-2026 13:55:40.26  INFO 15624 - [ main] : [0m[33m[winget] Done[33m
+28-11-2026 13:55:40.33  INFO 15624 - [ main] : [0m[33m[winget] Updating source: winget-font...[33m
+28-11-2026 13:55:40.39  INFO 15624 - [ main] : [0m[33m[winget] Done[33m
+28-11-2026 13:55:40.43  INFO 15624 - [ main] : [0m[33mPackage sources updated successfully (exitCode=0)[33m
+28-11-2026 13:55:40.46  INFO 15624 - [ main] : [0m[33m[3/5] Scanning all installed applications for available upgrades (--include-unknown)...[33m
+28-11-2026 13:56:03.76  WARN 15624 - [ main] : [0m[33m[winget] Failed when searching source; results will not be included: msstore[33m
+28-11-2026 13:56:03.83  INFO 15624 - [ main] : [0m[33m[winget] Name            Id                   Version Available Source[33m
+28-11-2026 13:56:03.91  INFO 15624 - [ main] : [0m[33m[winget] MongoDB Compass MongoDB.Compass.Full 1.49.4  1.53.3.0  winget[33m
+28-11-2026 13:56:03.98  INFO 15624 - [ main] : [0m[33m[winget] 1 upgrades available.[33m
+28-11-2026 13:56:04.05  INFO 15624 - [ main] : [0m[33m[winget] 1 package(s) have pins that prevent upgrade. Use the 'winget pin' command to view and edit pins. Using the '--include-pinned' argument may show more results.[33m
+28-11-2026 13:56:04.08  INFO 15624 - [ main] : [0m[33mInstalled app scan completed successfully (exitCode=0)[33m

@@ -1,0 +1,67 @@
+================================================================================
+Starting Win11DeepCleanup [PID 9704]
+28-11-2026 13:25:04.39  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Starting Win11DeepCleanup on MANISH-PC (MANISH)
+28-11-2026 13:25:04.45  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Log file target: H:\My Drive\Configs And Keys\Bat Files\Win11_Deep_Cleanup.log
+28-11-2026 13:25:04.53  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Administrator privileges verified.
+28-11-2026 13:25:05.14  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Approval mode selected: [A] One-time YES for all 9 steps.
+28-11-2026 13:25:05.20  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 1/9 - 10 pct] User Temp and Windows System Temp Files
+28-11-2026 13:25:05.30  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 1...
+28-11-2026 13:25:05.80  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 1 sub-task: Cleaning user temp folder [C:\Users\MANISH\AppData\Local\Temp]"[33m
+28-11-2026 13:25:06.04  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 1 sub-task: Cleaning Windows system temp folder [C:\Windows\Temp]"[33m
+28-11-2026 13:25:06.29  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 1...
+28-11-2026 13:25:06.69  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 1 complete. Space freed in this step: 0.02 MB"[32m
+28-11-2026 13:25:06.75  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 2/9 - 20 pct] Windows Prefetch Cache
+28-11-2026 13:25:06.84  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 2...
+28-11-2026 13:25:07.23  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 2 sub-task: Scanning and removing prefetch files in [C:\Windows\Prefetch]"[33m
+28-11-2026 13:25:07.47  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 2...
+28-11-2026 13:25:07.87  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 2 complete. Space freed in this step: 0.37 MB"[32m
+28-11-2026 13:25:07.92  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 3/9 - 32 pct] Windows Update Downloaded Installer Cache
+28-11-2026 13:25:08.02  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 3...
+28-11-2026 13:25:08.42  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 3 sub-task: Stopping Windows Update service [wuauserv]"[33m
+28-11-2026 13:25:10.70  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 3 sub-task: Clearing downloaded update files in [C:\Windows\SoftwareDistribution\Download]
+28-11-2026 13:25:10.92  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 3 sub-task: Starting Windows Update service [wuauserv]
+28-11-2026 13:25:13.00  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 3...
+28-11-2026 13:25:13.44  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 3 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:13.50  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 4/9 - 44 pct] Delivery Optimization Cache and Old Log Files
+28-11-2026 13:25:13.59  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 4...
+28-11-2026 13:25:14.02  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 4 sub-task: Stopping Delivery Optimization service [DoSvc]
+28-11-2026 13:25:16.30  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 4 sub-task: Clearing [C:\Windows\SoftwareDistribution\DeliveryOptimization]
+28-11-2026 13:25:16.52  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 4 sub-task: Removing *.log and *.etl older than 7 days in [C:\Windows\Logs]
+28-11-2026 13:25:16.85  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 4 sub-task: Removing installer logs in [C:\Windows\Panther]
+28-11-2026 13:25:17.08  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Step 4 sub-task: Starting Delivery Optimization service [DoSvc]
+28-11-2026 13:25:17.59  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 4...
+28-11-2026 13:25:17.99  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 4 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:18.04  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 5/9 - 56 pct] Recycle Bin (All Drives)
+28-11-2026 13:25:18.11  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 5...
+28-11-2026 13:25:18.50  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 5 sub-task: Emptying Recycle Bin across all drives"[33m
+28-11-2026 13:25:18.76  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 5...
+28-11-2026 13:25:19.19  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 5 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:19.24  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 6/9 - 68 pct] Explorer Thumbnail and Icon Cache
+28-11-2026 13:25:19.31  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 6...
+28-11-2026 13:25:19.69  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 6 sub-task: Removing *.db thumbnail and icon cache files in [C:\Users\MANISH\AppData\Local\Microsoft\Windows\Explorer]"[33m
+28-11-2026 13:25:19.92  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 6...
+28-11-2026 13:25:20.32  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 6 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:20.37  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 7/9 - 78 pct] Browser Cache and GPU/Shader Caches
+28-11-2026 13:25:20.44  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 7...
+28-11-2026 13:25:20.82  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 7 sub-task: Cleaning cache folders for [Microsoft Edge] at [C:\Users\MANISH\AppData\Local\Microsoft\Edge\User Data]"[33m
+28-11-2026 13:25:21.17  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 7 sub-task: Cleaning cache folders for [Google Chrome] at [C:\Users\MANISH\AppData\Local\Google\Chrome\User Data]"[33m
+28-11-2026 13:25:21.39  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 7 sub-task: Cleaning cache folders for [Brave Browser] at [C:\Users\MANISH\AppData\Local\BraveSoftware\Brave-Browser\User Data]"[33m
+28-11-2026 13:25:21.61  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 7...
+28-11-2026 13:25:22.01  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 7 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:22.05  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 8/9 - 88 pct] Developer and Package Manager Caches
+28-11-2026 13:25:22.11  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 8...
+28-11-2026 13:25:22.49  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 8 sub-task: Cleaning [pip cache] at [C:\Users\MANISH\AppData\Local\pip\Cache]"[33m
+28-11-2026 13:25:22.70  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 8 sub-task: Cleaning [npm cache] at [C:\Users\MANISH\AppData\Roaming\npm-cache]"[33m
+28-11-2026 13:25:22.93  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 8 sub-task: Cleaning [NuGet packages] at [C:\Users\MANISH\.nuget\packages]"[33m
+28-11-2026 13:25:23.14  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 8 sub-task: Cleaning [Gradle caches] at [C:\Users\MANISH\.gradle\caches]"[33m
+28-11-2026 13:25:23.36  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 8...
+28-11-2026 13:25:23.77  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 8 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:23.81  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [Step 9/9 - 96 pct] Windows Component Store (WinSxS) Cleanup
+28-11-2026 13:25:23.86  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Measuring baseline free space before Step 9...
+28-11-2026 13:25:24.24  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Step 9 sub-task: Running DISM component store cleanup (/StartComponentCleanup)"[33m
+28-11-2026 13:25:24.90  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : Calculating space freed by Step 9...
+28-11-2026 13:25:25.32  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Step 9 complete. Space freed in this step: 0.00 MB"[32m
+28-11-2026 13:25:25.57  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"[TASK IS 100 PERCENT COMPLETED] Cleanup finished"[32m
+28-11-2026 13:25:25.60  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Space freed breakdown: 0.02 MB (Step 1) + 0.37 MB (Step 2) + 0.00 MB (Step 3) + 0.00 MB (Step 4) + 0.00 MB (Step 5) + 0.00 MB (Step 6) + 0.00 MB (Step 7) + 0.00 MB (Step 8) + 0.00 MB (Step 9) = 0.39 MB"[32m
+28-11-2026 13:25:25.62  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [32m"Total space freed during this run: 0.39 MB"[32m
+28-11-2026 13:25:25.65  INFO 9704 --- [ main] c.m.w.DeepCleanupRunner : [33m"Full log saved to: H:\My Drive\Configs And Keys\Bat Files\Win11_Deep_Cleanup.log"[33m
