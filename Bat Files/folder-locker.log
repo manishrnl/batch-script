@@ -1,65 +1,11 @@
 ================================================================================
-28-11-2026 13:30:07.38  INFO 10693 --- [           main] c.m.w.FolderLockerRunner : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:30:07.42  INFO 10693 --- [           main] c.m.w.FolderLockerRunner : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:30:07.47  INFO 10693 --- [           main] c.m.w.FolderLockerRunner : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:30:07.52  WARN 10693 --- [           main] c.m.w.FolderLockerRunner : Folder [Private] is currently visible and unprotected.
-================================================================================
-28-11-2026 13:31:44.92  INFO 11010 --- [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:31:44.97  INFO 11010 --- [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:31:45.02  INFO 11010 --- [ main] : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:31:45.07  WARN 11010 --- [ main] : Folder [Private] is currently visible and unprotected.
-================================================================================
-28-11-2026 13:32:56.62  INFO 11245 --- [ main] c.m.w.FolderLockerRunner : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:32:56.67  INFO 11245 --- [ main] c.m.w.FolderLockerRunner : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:32:56.73  INFO 11245 --- [ main] c.m.w.FolderLockerRunner : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:32:56.79  WARN 11245 --- [ main] c.m.w.FolderLockerRunner : Folder [Private] is currently visible and unprotected.
-================================================================================
-28-11-2026 13:33:58.89  INFO 11448 - [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:33:58.94  INFO 11448 - [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:33:59.01  INFO 11448 - [ main] : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:33:59.07  WARN 11448 - [ main] : Folder [Private] is currently visible and unprotected.
-28-11-2026 13:34:02.87  INFO 11448 - [ main] : Renaming [Private] -> [Locker]...
-28-11-2026 13:34:02.94  INFO 11448 - [ main] : Applying hidden (+h) and system (+s) attributes to [Locker]...
-28-11-2026 13:34:03.01  INFO 11448 - [ main] : Folder [Locker] is now locked and hidden.
-28-11-2026 13:34:03.07  INFO 11448 - [ main] : Exiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log
-================================================================================
-28-11-2026 13:34:16.37  INFO 11506 - [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:34:16.42  INFO 11506 - [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:34:16.47  INFO 11506 - [ main] : Detected locked folder [Locker]. Routing to UNLOCK_PROMPT.
-28-11-2026 13:34:16.54  WARN 11506 - [ main] : Protected locker [Locker] is LOCKED. Authentication required.
-28-11-2026 13:34:26.72  INFO 11506 - [ main] : Computing SHA-256 hash for entered password...
-28-11-2026 13:34:27.11  INFO 11506 - [ main] : Password hash verified. Access granted.
-28-11-2026 13:34:27.15  INFO 11506 - [ main] : Removing hidden and system attributes from [Locker]...
-28-11-2026 13:34:27.22  INFO 11506 - [ main] : Renaming [Locker] -> [Private]...
-28-11-2026 13:34:27.27  INFO 11506 - [ main] : Folder [Private] unlocked and visible.
-28-11-2026 13:34:27.32  INFO 11506 - [ main] : Exiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log
-================================================================================
-28-11-2026 13:34:35.96  INFO 11569 - [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:34:36.02  INFO 11569 - [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:34:36.09  INFO 11569 - [ main] : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:34:36.16  WARN 11569 - [ main] : Folder [Private] is currently visible and unprotected.
-28-11-2026 13:34:44.21  WARN 11569 - [ main] : Invalid selection []. Please enter Y or N.
-28-11-2026 13:34:44.32  WARN 11569 - [ main] : Folder [Private] is currently visible and unprotected.
-28-11-2026 13:34:52.66  INFO 11569 - [ main] : User chose not to lock [Private].
-28-11-2026 13:34:52.73  INFO 11569 - [ main] : Exiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log
-================================================================================
-28-11-2026 13:34:57.31  INFO 11640 - [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:34:57.36  INFO 11640 - [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:34:57.42  INFO 11640 - [ main] : Detected unlocked folder [Private]. Routing to LOCK_PROMPT.
-28-11-2026 13:34:57.48  WARN 11640 - [ main] : Folder [Private] is currently visible and unprotected.
-28-11-2026 13:34:59.54  INFO 11640 - [ main] : Renaming [Private] -> [Locker]...
-28-11-2026 13:34:59.60  INFO 11640 - [ main] : Applying hidden (+h) and system (+s) attributes to [Locker]...
-28-11-2026 13:34:59.66  INFO 11640 - [ main] : Folder [Locker] is now locked and hidden.
-28-11-2026 13:34:59.71  INFO 11640 - [ main] : Exiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log
-================================================================================
-28-11-2026 13:35:05.74  INFO 11667 - [ main] : Starting SecureFolderLocker on MANISH-PC (MANISH)
-28-11-2026 13:35:05.79  INFO 11667 - [ main] : Target folder=[Private], hidden locker=[Locker]
-28-11-2026 13:35:05.85  INFO 11667 - [ main] : Detected locked folder [Locker]. Routing to UNLOCK_PROMPT.
-28-11-2026 13:35:05.92  WARN 11667 - [ main] : Protected locker [Locker] is LOCKED. Authentication required.
-28-11-2026 13:35:23.27  INFO 11667 - [ main] : User requested password reset workflow.
-28-11-2026 13:35:23.33  INFO 11667 - [ main] : PASSWORD RESET WIZARD started.
-28-11-2026 13:35:33.21  INFO 11667 - [ main] : Verifying old password hash...
-28-11-2026 13:35:42.99  INFO 11667 - [ main] : Generating new SHA-256 password hash...
-28-11-2026 13:35:43.37  INFO 11667 - [ main] : Updating STORED_HASH and PASSWORD_HINT in script file...
-28-11-2026 13:35:43.68  INFO 11667 - [ main] : Password and hint updated and saved successfully.
-28-11-2026 13:35:46.30  INFO 11667 - [ main] : Exiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log
+28-11-2026 14:23:32.55  INFO 21160 - [ main] : [0m[33mStarting SecureFolderLocker on MANISH-PC (MANISH)[33m
+28-11-2026 14:23:32.60  INFO 21160 - [ main] : [0m[33mTarget folder=[Private], hidden locker=[Locker][33m
+28-11-2026 14:23:32.65  INFO 21160 - [ main] : [0m[33mDetected locked folder [Locker]. Routing to UNLOCK_PROMPT.[33m
+28-11-2026 14:23:32.68  WARN 21160 - [ main] : [0m[33mProtected locker [Locker] is LOCKED. Authentication required.[33m
+28-11-2026 14:23:36.89  INFO 21160 - [ main] : [0m[33mComputing SHA-256 hash for entered password...[33m
+28-11-2026 14:23:37.17  INFO 21160 - [ main] : [0m[33mPassword hash verified. Access granted.[33m
+28-11-2026 14:23:37.21  INFO 21160 - [ main] : [0m[33mRemoving hidden and system attributes from [Locker]...[33m
+28-11-2026 14:23:37.25  INFO 21160 - [ main] : [0m[33mRenaming [Locker] -> [Private]...[33m
+28-11-2026 14:23:37.29  INFO 21160 - [ main] : [0m[33mFolder [Private] unlocked and visible.[33m
+28-11-2026 14:23:37.32  INFO 21160 - [ main] : [0m[33mExiting SecureFolderLocker. Log written to: H:\My Drive\Configs And Keys\Bat Files\folder-locker.log[33m
