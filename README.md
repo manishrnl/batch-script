@@ -1,3 +1,7 @@
+<div align="center">
+
+---
+
 ## ✨ Script library
 
 | Tool | What it does | Run Scripts  |  Resources |
@@ -25,12 +29,12 @@
 - Do not commit files from `Keys/`, exported credentials, backup archives, or generated logs.
 
 ## 📁 Repository layout
-
+<pre>
 ```text
 ├── Bat Files/   # Batch scripts and shortcuts
 ├── docs/        # Detailed guides for each script
 ├── Icons/       # Icons for shortcut customization
 └── Keys/        # Environment and secret configuration files
 ```
-
+</pre>
 <div align="center">
