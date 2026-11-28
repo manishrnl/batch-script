@@ -29,12 +29,14 @@
 - Do not commit files from `Keys/`, exported credentials, backup archives, or generated logs.
 
 ## 📁 Repository layout
-<pre>
-```text
-├── Bat Files/   # Batch scripts and shortcuts
-├── docs/        # Detailed guides for each script
-├── Icons/       # Icons for shortcut customization
-└── Keys/        # Environment and secret configuration files
-```
-</pre>
+<table align="center">
+  <tr>
+    <td align="left">
+      📜 <code>Bat Files/</code> — Batch scripts and shortcuts<br />
+      📚 <code>docs/</code> — Detailed guides for each script<br />
+      🎨 <code>Icons/</code> — Icons for shortcut customization<br />
+      🔑 <code>Keys/</code> — Environment and secret configuration files
+    </td>
+  </tr>
+</table>
 <div align="center">
