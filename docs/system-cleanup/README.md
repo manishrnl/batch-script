@@ -1,16 +1,24 @@
+<div align="center">
+
 # 🧹 Full System Cleanup
 
-**📑 Script:** [`Bat Files/Full System Cleanup.bat`](<../../Bat%20Files/Full%20System%20Cleanup.bat>)
+**Choose targeted Windows cleanup steps and review the reported space change.**
 
-**🎨 Icon:** [`Icons/cleanup.ico`](../../Icons/cleanup.ico)
+[📜 Open batch script](<../../Bat%20Files/Full%20System%20Cleanup.bat>) · [🏠 Project home](../../README.md)
 
-### 🎯 Purpose
+</div>
+
+🎨 **Shortcut icon:** [View icon file](../../Icons/cleanup.ico)
+
+---
+
+## 🎯 Purpose
 
 This script offers nine optional Windows, cache, and component-store cleanup steps. It measures the difference in free bytes on `C:` before and after each successful step and reports both step-level and total results.
 
 It keeps a persistent console open and requires Administrator privileges.
 
-### 🔄 Cleanup Flow
+## 🔄 Cleanup Flow
 
 | 📥 Input                      | 🔧 Processing Stage                                    | 📤 Output                    |
 | ------------------------------ | ------------------------------------------------------ | --------------------------- |
@@ -20,7 +28,7 @@ It keeps a persistent console open and requires Administrator privileges.
 | Before/after `C:` free space | Measure positive free-space delta                      | Step and total MB/GB report |
 | Temporary state files          | Remove tracking state                                  | Final log                   |
 
-### 🔀 Diagram
+## 🔀 Diagram
 
 ```mermaid
 flowchart TD
@@ -35,7 +43,7 @@ flowchart TD
     H --> I[Write cleanup log]
 ```
 
-### 📦 Output Table
+## 📦 Output Table
 
 | 📦 Output | 📍 Location | 📝 What to expect |
 |---|---|---|
@@ -44,14 +52,14 @@ flowchart TD
 | Temporary measurement state | `%ProgramData%\Win11DeepCleanup_<PID>\` during execution | Before/after free-space values; normally deleted at completion |
 | Final space report | Console and cleanup log | Estimated positive free-space delta on `C:`; not an exact file-deletion count |
 
-### 🎛️ Approval Modes
+## 🎛️ Approval Modes
 
 | 🎛️ Mode | Behavior                                                     |
 | ----- | ------------------------------------------------------------ |
 | `A` | Automatically approves all nine steps with one-time approval |
 | `M` | Displays details and asks Y/N before every step              |
 
-### 🧹 Nine Cleanup Steps
+## 🧹 Nine Cleanup Steps
 
 | 🔢 Step | 🧹 Area                        | ⚙️ Main Mechanism                                        | ⚠️ Safety/Effect                               |
 | ---- | ------------------------------ | -------------------------------------------------------- | ---------------------------------------------- |
@@ -65,29 +73,29 @@ flowchart TD
 | 8    | Developer/package caches       | Clear pip, npm, NuGet, and Gradle caches                 | Packages/sources can be restored from internet |
 | 9    | Windows component store        | Run DISM StartComponentCleanup                           | Removes superseded update components           |
 
-### 🔍 Detailed Step Explanations
+## 🔍 Detailed Step Explanations
 
-#### 1. 🧹 TEMP folders
+### 1. 🧹 TEMP folders
 
 Removes entries below `%TEMP%` and `C:\Windows\Temp`. Files that are open or locked are skipped because PowerShell deletion is run with `SilentlyContinue`.
 
-#### 2. ⚡ Prefetch
+### 2. ⚡ Prefetch
 
 Deletes Windows prefetch cache entries. It may slightly affect first-run launch timing while Windows rebuilds these optimizations.
 
-#### 3. 🔄 Windows Update downloads
+### 3. 🔄 Windows Update downloads
 
 Stops `wuauserv`, removes `C:\Windows\SoftwareDistribution\Download`, and starts the service again. The script does not delete the update database or intentionally remove installed updates.
 
-#### 4. 📦 Delivery Optimization and logs
+### 4. 📦 Delivery Optimization and logs
 
 Stops `DoSvc`, clears Delivery Optimization files, removes old `.log` and `.etl` files from `C:\Windows\Logs`, removes installer logs from `C:\Windows\Panther`, and restarts the service.
 
-#### 5. 🗑️ Recycle Bin
+### 5. 🗑️ Recycle Bin
 
 Uses `Clear-RecycleBin -Force` across connected drives. This step is irreversible for the deleted items in the bin.
 
-#### 6. 🖼️ Explorer caches
+### 6. 🖼️ Explorer caches
 
 Removes `.db` cache files beneath:
 
@@ -95,11 +103,11 @@ Removes `.db` cache files beneath:
 %LOCALAPPDATA%\Microsoft\Windows\Explorer
 ```
 
-#### 7. 🌐 Browser caches
+### 7. 🌐 Browser caches
 
 Scans profile directories for Edge, Chrome, and Brave and removes rebuildable cache subfolders only. It does not request deletion of bookmark databases or credential storage.
 
-#### 8. 👨‍💻 Developer caches
+### 8. 👨‍💻 Developer caches
 
 Targets:
 
@@ -112,7 +120,7 @@ Targets:
 
 No project source folders are named in this cleanup block.
 
-#### 9. 🪟 DISM component cleanup
+### 9. 🪟 DISM component cleanup
 
 Runs:
 
@@ -122,7 +130,7 @@ dism /Online /Cleanup-Image /StartComponentCleanup
 
 This can take several minutes and should not be interrupted.
 
-### 📊 Measurement and Report
+## 📊 Measurement and Report
 
 Before each step, the script records `C:` free space in a private state directory under `%ProgramData%\Win11DeepCleanup_<PID>`. Afterward, it records the free-space increase and builds an equation similar to:
 

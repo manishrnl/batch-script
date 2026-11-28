@@ -1,16 +1,24 @@
+<div align="center">
+
 # 💾 Windows 11 Complete Backup
 
-**📑 Script:** [`Bat Files/Win 11 Complete Backup.bat`](<../../Bat%20Files/Win%2011%20Complete%20Backup.bat>)
+**Back up applications, selected Windows settings, app data, and drivers for restoration.**
 
-**🎨 Icon:** [`Icons/Backup.ico`](../../Icons/Backup.ico)
+[📜 Open batch script](<../../Bat%20Files/Win%2011%20Complete%20Backup.bat>) · [🏠 Project home](../../README.md)
 
-### 🎯 Purpose
+</div>
+
+🎨 **Shortcut icon:** [View icon file](../../Icons/Backup.ico)
+
+---
+
+## 🎯 Purpose
 
 This is the most comprehensive script in the workspace. It inventories applications, exports Windows settings, backs up application configuration, exports drivers and Wi-Fi profiles, creates a one-click restore script, compresses the package, and optionally creates a Windows restore point.
 
 It is intended to be run as Administrator. The script selects `D:\Full Windows Backup With Apps Settings` as its first destination, then falls back to `C:\Full Windows Backup With Apps Settings` if `D:` is unavailable or cannot be prepared.
 
-### 🔄 Top-level Flow
+## 🔄 Top-level Flow
 
 | 📥 Input                         | 🔧 Processing Stage                                              | 📤 Output                               |
 | --------------------------------- | ---------------------------------------------------------------- | --------------------------------------- |
@@ -23,7 +31,7 @@ It is intended to be run as Administrator. The script selects `D:\Full Windows B
 | Generated restore instructions    | Build a restore batch file                                       | `1_CLICK_RESTORE.bat`                 |
 | Backup package                    | Create a ZIP archive and optionally a restore point              | Timestamped `.zip` and completion log |
 
-### 🔀 Diagram
+## 🔀 Diagram
 
 ```mermaid
 flowchart TD
@@ -41,7 +49,7 @@ flowchart TD
     J --> K
 ```
 
-### 📦 Output Table
+## 📦 Output Table
 
 | 📦 Output | 📍 Location | 📝 What it contains |
 |---|---|---|
@@ -50,9 +58,9 @@ flowchart TD
 | Restore script | `<backup folder>\1_CLICK_RESTORE.bat` | Automated driver, selected registry, Wi-Fi, app, and settings restore workflow |
 | Run log | `<backup folder>\Win11_Backup_Suite.log` | Progress and warnings for the backup run |
 
-### 🔍 Detailed Stages
+## 🔍 Detailed Stages
 
-#### 1. 🛡️ Privilege check and destination selection
+### 1. 🛡️ Privilege check and destination selection
 
 The script uses `net session` to verify Administrator access. If privileges are missing, it stops immediately and asks the user to restart it from an elevated context.
 
@@ -73,7 +81,7 @@ If `D:` cannot be prepared, the script tries the matching `C:` location.
 
 > **⚠️ Review before running:** the current script's failure handlers can delete up to five oldest top-level entries from `D:\` when it cannot create the primary target; up to two older matching backup folders when preparing the `C:` fallback; and the oldest *other* matching backup folder if ZIP compression fails. These are destructive cleanup paths. Do not run it with valuable data on the destination until these handlers have been reviewed and made safe.
 
-#### 2. 📦 Application inventory
+### 2. 📦 Application inventory
 
 The script collects multiple application sources:
 
@@ -86,7 +94,7 @@ The script collects multiple application sources:
 | Chocolatey                      | `choco_packages.txt`             | Locally installed package IDs                                 |
 | Microsoft Store/Appx            | `microsoft_store_apps.csv`       | Package name, full name, and version                          |
 
-#### 3. 🪟 Windows settings export
+### 3. 🪟 Windows settings export
 
 The script exports selected registry hives and system configuration:
 
@@ -98,7 +106,7 @@ The script exports selected registry hives and system configuration:
 
 It also exports Wi-Fi profiles with their keys into `Network_And_Keys\WiFi_Profiles`.
 
-#### 4. ⚙️ Application settings backup
+### 4. ⚙️ Application settings backup
 
 The script copies:
 
@@ -108,7 +116,7 @@ The script copies:
 
 Cache-heavy directories such as `Cache`, `Code Cache`, GPU caches, Shader caches, logs, temp folders, browser storage, and Playwright directories are excluded.
 
-#### 5. 🧩 Hardware driver export
+### 5. 🧩 Hardware driver export
 
 The script runs:
 
@@ -118,7 +126,7 @@ dism /online /export-driver /destination:<backup>\Drivers_Backup
 
 The DISM output is redirected to `Drivers_Backup\driver_export_log.txt`.
 
-#### 6. ♻️ Generated one-click restore
+### 6. ♻️ Generated one-click restore
 
 The script dynamically writes `1_CLICK_RESTORE.bat` next to the backup data. That generated script:
 
@@ -131,11 +139,11 @@ The script dynamically writes `1_CLICK_RESTORE.bat` next to the backup data. Tha
 7. restores Roaming, Local, and UWP application settings with Robocopy; and
 8. instructs the user to restart Windows.
 
-#### 7. 🗜️ ZIP compression and restore point
+### 7. 🗜️ ZIP compression and restore point
 
 The script compresses the backup folder contents into a ZIP beside the folder. If compression fails, it leaves the complete uncompressed backup available. It also prompts for optional creation of a Windows restore point named `FullBackup_<timestamp>`.
 
-### ♻️ Generated Restore Flow
+## ♻️ Generated Restore Flow
 
 | Phase | Mechanism       | Result                               |
 | ----- | --------------- | ------------------------------------ |
@@ -147,7 +155,7 @@ The script compresses the backup folder contents into a ZIP beside the folder. I
 | 85%   | Robocopy        | Application settings restored        |
 | 100%  | User action     | PC restart and validation            |
 
-### 📝 Logging
+## 📝 Logging
 
 The initial log is stored in `%TEMP%`. After the backup destination is created, the script copies the log to:
 
@@ -157,7 +165,7 @@ The initial log is stored in `%TEMP%`. After the backup destination is created, 
 
 The console and log use Spring Boot-style message levels and a random run ID.
 
-### ⚠️ Important Warnings
+## ⚠️ Important Warnings
 
 - A backup may include secrets, browser/application state, Wi-Fi credentials, and private configuration.
 - Registry restore and app-setting restore can overwrite newer settings.

@@ -1,10 +1,18 @@
+<div align="center">
+
 # 🔐 Lock Unlock Folder
 
-**📑 Script:** [`Bat Files/Lock Unlock Folder.bat`](<../../Bat%20Files/Lock%20Unlock%20Folder.bat>)
+**Toggle folder visibility with password verification. Hidden is not encrypted.**
 
-**🎨 Icon:** [`Icons/Lock.ico`](../../Icons/Lock.ico)
+[📜 Open batch script](<../../Bat%20Files/Lock%20Unlock%20Folder.bat>) · [🏠 Project home](../../README.md)
 
-### 🎯 Purpose
+</div>
+
+🎨 **Shortcut icon:** [View icon file](../../Icons/Lock.ico)
+
+---
+
+## 🎯 Purpose
 
 This script manages two folder names in the CMD **current working directory** at launch (not necessarily the folder containing the `.bat` file):
 
@@ -17,7 +25,7 @@ The password is stored in the script as a SHA-256 hash, not as plain text. The s
 
 > **Security limitation:** Hidden/system attributes are visibility controls, not encryption. Do not use this script as the only protection for highly sensitive data.
 
-### 🔀 Locker State Flow
+## 🔀 Locker State Flow
 
 | Current State | Detected Condition    | Route                      |
 | ------------- | --------------------- | -------------------------- |
@@ -25,7 +33,7 @@ The password is stored in the script as a SHA-256 hash, not as plain text. The s
 | Unlocked      | `Private` exists    | Lock confirmation          |
 | Missing       | Neither folder exists | Create `Private`         |
 
-### 🔀 Diagram
+## 🔀 Diagram
 
 ```mermaid
 flowchart TD
@@ -42,7 +50,7 @@ flowchart TD
     J -->|Invalid| I
 ```
 
-### 📦 Output Table
+## 📦 Output Table
 
 | 📦 Output | 📍 Location | 📝 What to expect |
 |---|---|---|
@@ -51,7 +59,7 @@ flowchart TD
 | Run log | Beside the `.bat` file as `folder-locker.log` | State transitions and authentication results; no password plaintext |
 | Updated password configuration | Inside the `.bat` file | Successful reset updates `STORED_HASH` and `PASSWORD_HINT` |
 
-### 🔒 Lock Workflow
+## 🔒 Lock Workflow
 
 | 📥 Input                   | ⚙️ Action                        | 📤 Output                        |
 | --------------------------- | -------------------------------- | -------------------------------- |
@@ -62,7 +70,7 @@ flowchart TD
 
 The script validates the rename result with `errorlevel`.
 
-### 🔓 Unlock Workflow
+## 🔓 Unlock Workflow
 
 | 📥 Input    | 🔧 Processing                                                      | 📤 Result                          |
 | ------------ | ----------------------------------------------------------------- | ---------------------------------- |
@@ -72,11 +80,11 @@ The script validates the rename result with `errorlevel`.
 | Mismatch     | Log denial                                                        | Folder remains locked              |
 | `RESET`    | Start reset wizard                                                | Old password verification required |
 
-### 🆕 Initial Setup
+## 🆕 Initial Setup
 
 If neither folder exists, the script creates `Private` and gives instructions to place files inside it before running the script again.
 
-### 🔑 Password Reset Flow
+## 🔑 Password Reset Flow
 
 | 🔢 Step             | ✅ Requirement                          | 🛡️ Protection                      |
 | ------------------- | --------------------------------------- | ---------------------------------- |
@@ -88,7 +96,7 @@ If neither folder exists, the script creates `Private` and gives instructions to
 
 The script rejects an incorrect old password and leaves the existing credential unchanged.
 
-### 📝 Logging and Password Safety
+## 📝 Logging and Password Safety
 
 The log is written to:
 

@@ -1,8 +1,8 @@
-# 🔄 Update All Programs
+<div align="center">
 
-**📑 Script:** [`Bat Files/Update All Programs.bat`](<../../Bat%20Files/Update%20All%20Programs.bat>)
+🎨 **Shortcut icon:** [View icon file](<../../Icons/App%20update.ico>)
 
-**🎨 Icon:** [`Icons/App update.ico`](<../../Icons/App%20update.ico>)
+---
 
 ### 🎯 Purpose
 
@@ -12,13 +12,13 @@ When launched without `--persistent`, the script reopens itself through `cmd /k`
 
 ### 🔄 Update Flow
 
-| 📥 Input                   | 🔧 Processing Stage                        | 📤 Output                                  |
-| --------------------------- | ------------------------------------------ | ------------------------------------------ |
-| Winget availability         | Run `where winget`                       | Continue or stop with an error             |
-| Winget sources              | `winget source update`                   | Refreshed package metadata                 |
-| Installed package set       | `winget upgrade --include-unknown`       | Upgrade scan displayed and logged          |
-| Comma-separated package IDs | Pin selected IDs temporarily               | Skip list applied                          |
-| User confirmation           | `winget upgrade --all --include-unknown` | Upgrade command executed                   |
+| 📥 Input                    | 🔧 Processing Stage                         | 📤 Output                                           |
+| --------------------------- | ------------------------------------------- | --------------------------------------------------- |
+| Winget availability         | Run `where winget`                        | Continue or stop with an error                      |
+| Winget sources              | `winget source update`                    | Refreshed package metadata                          |
+| Installed package set       | `winget upgrade --include-unknown`        | Upgrade scan displayed and logged                   |
+| Comma-separated package IDs | Pin selected IDs temporarily                | Skip list applied                                   |
+| User confirmation           | `winget upgrade --all --include-unknown`  | Upgrade command executed                            |
 | Skip package IDs            | Attempt to remove the listed pins afterward | Pre-existing pins for those IDs may also be removed |
 
 The cleanup does not distinguish newly created pins from pins that were already present.
@@ -40,11 +40,11 @@ flowchart TD
 
 ### 📦 Output Table
 
-| 📦 Output | 📍 Location | 📝 What to expect |
-|---|---|---|
-| Upgrade log | `Bat Files\winget-update.log` | Source refresh, scan output, upgrade messages, warnings, and exit status |
-| Updated applications | Installed application locations | Winget-managed packages may be upgraded; installers can require network access or further prompts |
-| Pin changes | Winget pin configuration | The script attempts to remove the IDs in the skip list after upgrading; if an ID was already pinned before the run, its existing pin may also be removed |
+| 📦 Output            | 📍 Location                     | 📝 What to expect                                                                                                                                        |
+| -------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Upgrade log          | `Bat Files\winget-update.log` | Source refresh, scan output, upgrade messages, warnings, and exit status                                                                                 |
+| Updated applications | Installed application locations | Winget-managed packages may be upgraded; installers can require network access or further prompts                                                        |
+| Pin changes          | Winget pin configuration        | The script attempts to remove the IDs in the skip list after upgrading; if an ID was already pinned before the run, its existing pin may also be removed |
 
 ### 🔍 Detailed Behavior
 

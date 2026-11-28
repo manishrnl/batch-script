@@ -1,16 +1,24 @@
+<div align="center">
+
 # 📂 File Organizer by Folder
 
-**📑 Script:** [`Bat Files/File organizer By Folder.bat`](<../../Bat%20Files/File%20organizer%20By%20Folder.bat>)
+**Sort files into extension-based folders—without scanning subfolders or overwriting duplicates.**
 
-**🎨 Icon:** [`Icons/File Organiser.ico`](<../../Icons/File%20Organiser.ico>)
+[📜 Open batch script](<../../Bat%20Files/File%20organizer%20By%20Folder.bat>) · [🏠 Project home](../../README.md)
 
-### 🎯 Purpose
+</div>
+
+🎨 **Shortcut icon:** [View icon file](<../../Icons/File%20Organiser.ico>)
+
+---
+
+## 🎯 Purpose
 
 This script runs inside the folder containing the `.bat` file and moves immediate files into developer-oriented category folders based on file extension.
 
 It does not recursively scan subdirectories and does not rename files.
 
-### 🔄 Organization Flow
+## 🔄 Organization Flow
 
 | 📥 Input                                      | 🔧 Processing Stage                   | 📤 Output                       |
 | ---------------------------------------------- | ------------------------------------- | ------------------------------- |
@@ -20,7 +28,7 @@ It does not recursively scan subdirectories and does not rename files.
 | Duplicate category filename                    | Skip move                             | Existing file remains untouched |
 | Temporary `.crdownload`, `.part`, `.tmp` | Skip                                  | File left in place              |
 
-### 🔀 Diagram
+## 🔀 Diagram
 
 ```mermaid
 flowchart TD
@@ -40,7 +48,7 @@ flowchart TD
     J --> B
 ```
 
-### 📦 Output Table
+## 📦 Output Table
 
 | 📦 Output | 📍 Location | 📝 What to expect |
 |---|---|---|
@@ -49,7 +57,7 @@ flowchart TD
 | Skipped files | Original directory | `.crdownload`, `.part`, `.tmp`, the script itself, and duplicate target names remain |
 | Run status | Console | Completion message; this script does not create a dedicated log file |
 
-### 🗂️ Categories
+## 🗂️ Categories
 
 | 🗂️ Category       | 🧩 Extensions                                                                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -65,7 +73,7 @@ flowchart TD
 | 🎵 Media             | `.mp3`, `.wav`, `.mp4`, `.mkv`, `.avi` |
 | 📂 Others            | Any remaining non-temporary file |
 
-### ⚙️ Implementation Details
+## ⚙️ Implementation Details
 
 The `:m` subroutine receives a folder name and extension list. The `:n` subroutine shifts through the extensions one at a time.
 
@@ -78,6 +86,6 @@ For each extension:
 
 The script excludes itself by comparing `self` with `%%~nxf`, preventing accidental movement of the batch file. It also leaves active or incomplete downloads alone.
 
-### ⚠️ Caveat
+## ⚠️ Caveat
 
 Files are only compared at the immediate folder level. If a file with the same name already exists in the destination, the script does not overwrite it.
