@@ -1,7 +1,3 @@
-<div align="center">
-
----
-
 ## ✨ Script library
 
 | Tool | What it does | Run Scripts  |  Resources |
