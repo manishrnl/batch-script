@@ -4,11 +4,11 @@
 
 **Sort files into extension-based folders—without scanning subfolders or overwriting duplicates.**
 
-[📜 Open batch script](<../../Bat%20Files/File%20organizer%20By%20Folder.bat>) · [🏠 Project home](../../README.md)
+[📜 Open batch script](<../Bat%20Files/File%20organizer%20By%20Folder.bat>) · [🏠 Project home](../README.md)
 
 </div>
 
-🎨 **Shortcut icon:** [View icon file](<../../Icons/File%20Organiser.ico>)
+🎨 **Shortcut icon:** [View icon file](<../Icons/File%20Organiser.ico>)
 
 ---
 

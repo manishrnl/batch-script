@@ -4,11 +4,11 @@
 
 **Toggle folder visibility with password verification. Hidden is not encrypted.**
 
-[📜 Open batch script](<../../Bat%20Files/Lock%20Unlock%20Folder.bat>) · [🏠 Project home](../../README.md)
+[📜 Open batch script](<../Bat%20Files/Lock%20Unlock%20Folder.bat>) · [🏠 Project home](../README.md)
 
 </div>
 
-🎨 **Shortcut icon:** [View icon file](../../Icons/Lock.ico)
+🎨 **Shortcut icon:** [View icon file](../Icons/Lock.ico)
 
 ---
 

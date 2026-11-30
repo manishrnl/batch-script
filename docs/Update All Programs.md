@@ -1,6 +1,6 @@
 <div align="center">
 
-🎨 **Shortcut icon:** [View icon file](<../../Icons/App%20update.ico>)
+🎨 **Shortcut icon:** [View icon file](<../Icons/App%20update.ico>)
 
 ---
 

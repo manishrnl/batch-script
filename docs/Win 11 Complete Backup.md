@@ -4,11 +4,11 @@
 
 **Back up applications, selected Windows settings, app data, and drivers for restoration.**
 
-[📜 Open batch script](<../../Bat%20Files/Win%2011%20Complete%20Backup.bat>) · [🏠 Project home](../../README.md)
+[📜 Open batch script](<../Bat%20Files/Win%2011%20Complete%20Backup.bat>) · [🏠 Project home](../README.md)
 
 </div>
 
-🎨 **Shortcut icon:** [View icon file](../../Icons/Backup.ico)
+🎨 **Shortcut icon:** [View icon file](../Icons/Backup.ico)
 
 ---
 

@@ -4,11 +4,11 @@
 
 **Choose targeted Windows cleanup steps and review the reported space change.**
 
-[📜 Open batch script](<../../Bat%20Files/Full%20System%20Cleanup.bat>) · [🏠 Project home](../../README.md)
+[📜 Open batch script](<../Bat%20Files/Full%20System%20Cleanup.bat>) · [🏠 Project home](../README.md)
 
 </div>
 
-🎨 **Shortcut icon:** [View icon file](../../Icons/cleanup.ico)
+🎨 **Shortcut icon:** [View icon file](../Icons/cleanup.ico)
 
 ---
 
